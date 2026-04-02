@@ -1,0 +1,304 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.logo {
+    width: 85px;
+    border: 2px solid black;
+}
+
+
+ul li {
+    display: inline-block;
+    padding: 17px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 120px;
+}
+
+.navbar a {
+    font-size: 14px;
+    text-decoration: none;
+    color: black;
+}
+
+.button {
+    background-color: #0087DB;
+    width: 140px;
+    height: 50px;
+    border-radius: 40px;
+    text-align: center;
+    align-items: center;
+}
+
+.button a {
+    text-align: center;
+    align-items: center;
+    color: #0087DB;
+    /* display: none; */
+}
+
+.appear {
+    color: blue;
+}
+
+.appear:hover {
+    display: block;
+}
+
+.button a:hover {
+    color: white;
+}
+
+.sec-one {
+    height: 70vh;
+    background-image: url(https://sheleadsafrica.org/wp-content/uploads/2023/12/leighann-blackwood-hx87JWG4yCI-unsplash-1.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.sec-one h2 {
+    color: white;
+    font-size: 44px;
+    font-weight: 700;
+    padding-top: 350px;
+    padding-left: 100px;
+}
+
+.sec-two-div {
+    margin: 200px 7% 0 7%;
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.sec-two-div h2 {
+    font-size: 44px;
+    font-weight: 700;
+}
+
+.sec-two-div p {
+    padding-top: 10px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+}
+
+.sec-two-div a button {
+    border: none;
+    margin-top: 20px;
+    background-color: #0087DB;
+    padding: 12px 32px;
+    border-radius: 30px;
+    color: #0087DB;
+    font-size: 16px;
+}
+
+.sec-two-div a button:hover {
+    color: white;
+}
+
+.sec-three {
+    background-color: #0087DB;
+    height: 100vh;
+    background-image: url(https://sheleadsafrica.org/wp-content/uploads/2023/11/pattern-bg.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.parent {
+    margin: 60px 7%;
+    padding-top: 20px;
+}
+
+.parent p {
+    color: #0087DB;
+    background-color: #C0E7FF;
+    margin-top: 50px;
+    font-size: 14px;
+    width: fit-content;
+    padding: 3px 50px;
+    border-radius: 30px;
+}
+
+.sec-three-div-one {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.sec-three-div-one h2 {
+    color: #EEEEEE;
+    font-size: 44px;
+    font-weight: 700;
+}
+
+.sec-three-div-one a button {
+    border: none;
+    color: #0087DB;
+    background-color: #EEEEEE;
+    padding: 12px 40px;
+    border-radius: 30px;
+    font-size: 18px;
+}
+
+.sec-three-div-one a button:hover {
+    border: 3px solid #EEEEEE;
+    color: #EEEEEE;
+    background-color: #0087DB;
+}
+
+.grid-div {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.grid-div img {
+    width: 80px;
+}
+
+.grid-div h4 {
+    margin-left: 40px;
+    color: white;
+    font-size: 20px;
+}
+
+.grid-div p {
+    background-color: #0087DB;
+    color: white;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    margin-left: 0px;
+    margin-top: 16px;
+}
+
+.grid-div-one {
+    display: flex;
+    padding-top: 50px;
+
+}
+
+.grid-div-two {
+    display: flex;
+    padding-top: 50px;
+}
+
+.grid-div-three {
+    display: flex;
+    padding-top: 50px;
+}
+
+.grid-text {
+    align-items: center;
+    text-align: start;
+}
+
+.pill-shape {
+    margin: auto;
+    margin-top: 60px;
+    background-color: #EEEEEE;
+    display: flex;
+    justify-content: space-around;
+    width: fit-content;
+    align-items: center;
+    gap: 200px;
+    padding: 10px 30px;
+    border-radius: 30px;
+}
+
+.a {
+    background-color: #0087DB;
+    padding: 10px 30px;
+    border-radius: 30px;
+    color: #EEEEEE;
+    font-size: 18px;
+}
+
+.b {
+    margin-right: 90px;
+}
+
+.b a {
+    text-decoration: none;
+    color: #0087DB;
+    font-size: 18px;
+}
+
+.img-text img {
+    width: 380px;
+}
+
+.img-text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.img-texts {
+    width: 450px;
+}
+
+.img-texts h2 {
+    font-size: 44px;
+    font-weight: 700;
+}
+
+.img-texts p {
+    font-size: 17px;
+    line-height: 24px;
+    font-weight: 400;
+    margin-top: 20px;
+}
+
+.socials img {
+    width: 20px;
+}
+
+.footer {
+    background-color: rgb(0, 0, 0);
+    color: white;
+    padding-top: 60px;
+    height: 500px;
+}
+
+.footer-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+}
+
+.footer h4{
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+.footer ol{
+    list-style: none;
+    padding: 0;
+}
+.footer ol a{
+    text-decoration: none;
+    padding: 20px 20px;
+    color: white;
+}
+
+.copyright{
+    text-align: center;
+    padding-top: 150px;
+}
